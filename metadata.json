@@ -1,0 +1,5 @@
+{
+  "name": "AI xàm Creator Studio",
+  "description": "Upload a character image and up to three product images to generate a set of professional-looking advertisements. The application also creates a video script prompt based on the generated visuals, providing a complete starter kit for your marketing campaign.",
+  "requestFramePermissions": []
+}
